@@ -2,7 +2,7 @@
 
 ![awesome-ai-governance: project banner](docs/images/banner.png)
 
-[![Checks](https://github.com/pJijesh/awesome-ai-governance/actions/workflows/test.yml/badge.svg)](https://github.com/pJijesh/awesome-ai-governance/actions/workflows/test.yml) [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE) ![Resources](https://img.shields.io/badge/resources-35-informational.svg)
+[![Checks](https://github.com/pJijesh/awesome-ai-governance/actions/workflows/test.yml/badge.svg)](https://github.com/pJijesh/awesome-ai-governance/actions/workflows/test.yml) [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE) ![Resources](https://img.shields.io/badge/resources-36-informational.svg)
 
 A short, checked list of primary sources and open-source tools for AI governance: the law, the standards, the guidance from public bodies, the security references, the incident databases and the tools for testing and fairness.
 
@@ -77,6 +77,7 @@ Open-source tools for testing and evaluating AI systems.
 - [garak](https://github.com/NVIDIA/garak): A vulnerability scanner for large language models.
 - [Giskard](https://github.com/Giskard-AI/giskard-oss): An open-source evaluation and testing library for LLM agents.
 - [Inspect](https://github.com/UKGovernmentBEIS/inspect_ai): A framework for large language model evaluations from the UK AI Security Institute.
+- [NeoMundi Evidence Verify](https://github.com/neomundi-io/neomundi-evidence-gateway): A Python tool for checking the integrity and signatures of archived AI evaluation records offline.
 - [promptfoo](https://github.com/promptfoo/promptfoo): A command-line tool and library for evaluating and red-teaming LLM applications.
 - [PyRIT](https://github.com/microsoft/PyRIT): A framework for finding risks in generative AI systems, from Microsoft.
 

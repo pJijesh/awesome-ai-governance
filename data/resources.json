@@ -190,6 +190,12 @@
     },
     {
       "category": "Testing, evaluation and red teaming tools",
+      "name": "NeoMundi Evidence Verify",
+      "url": "https://github.com/neomundi-io/neomundi-evidence-gateway",
+      "description": "A Python tool for checking the integrity and signatures of archived AI evaluation records offline."
+    },
+    {
+      "category": "Testing, evaluation and red teaming tools",
       "name": "promptfoo",
       "url": "https://github.com/promptfoo/promptfoo",
       "description": "A command-line tool and library for evaluating and red-teaming LLM applications."

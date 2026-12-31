@@ -201,6 +201,12 @@
       "description": "A framework for finding risks in generative AI systems, from Microsoft."
     },
     {
+      "category": "Testing, evaluation and red teaming tools",
+      "name": "agentest",
+      "url": "https://github.com/srpadmanabhuni/agentest",
+      "description": "A pytest plugin that checks recorded AI agent traces and tool calls offline."
+    },
+    {
       "category": "Fairness tools",
       "name": "AI Fairness 360",
       "url": "https://github.com/Trusted-AI/AIF360",
